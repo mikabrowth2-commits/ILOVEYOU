@@ -11,7 +11,14 @@ h1,h2{font-family:var(--display);color:var(--moss)}h1{font-size:clamp(2rem,6vw,3
 .music{position:fixed;top:14px;left:14px;z-index:20;border:2px solid white;outline:2px solid var(--sage-dark);border-radius:999px;background:rgba(250,249,244,.94);padding:8px 13px;font:600 .86rem var(--display);cursor:pointer}
 .lock-note{margin-top:20px;padding:12px;border-radius:14px;background:#fff0f2;color:#8f2335;font-weight:800}
 @media(max-width:520px){body{padding-top:140px}nav{top:72px}nav a{font-size:.8rem;padding:7px 10px}}
-</style></head><body><div class="ribbon top"></div><div class="ribbon bottom"></div><button class="music" id="musicBtn">♫ Enable sound</button><audio id="bgMusic" src="music.mp3" loop preload="none"></audio><nav aria-label="Main navigation"><a class="current" href="index.html">10.05.2024</a><a class="" href="meter.html">love meter</a><a class="" href="letter.html">letter</a><a class="" href="memories.html">memories</a><a class="" href="surprise.html">Surprise</a></nav><main><section class="paper"><div class="eyebrow">A little website made for you</div><div class="heart">♡</div><h1>For You, Always ♡</h1><p>I made a little corner of the internet just for you. There are a few things waiting for you inside, but first…</p><p>Go on. I promise it's worth it.</p><a class="btn primary" href="meter.html">Start here →</a></section></main><script>
+</style></head><body><div class="ribbon top"></div><div class="ribbon bottom"></div><button class="music" id="musicBtn">♫ Enable sound</button><audio id="bgMusic" src="music.mp3" loop preload="none"></audio><nav aria-label="Main navigation"><a class="current" href="index.html">10.05.2024</a><a class="" href="meter.html">love meter</a><a class="" href="letter.html">letter</a><a class="" href="memories.html">memories</a><a class="" href="surprise.html">Surprise</a></nav><main><section class="paper">
+  <div class="eyebrow">10.05.2024</div>
+  <div class="heart">♡</div>
+  <h1>for you ♡</h1>
+  <p>I love you so much and I want you to know it, even if I'm sometimes not the best at showing it</p>
+  <p>mizzboy ♡</p>
+  <a class="btn primary" href="meter.html">Start here →</a>
+</section></main><script>
 const audio=document.getElementById('bgMusic'),btn=document.getElementById('musicBtn');
 btn.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();btn.textContent='♫ Mute sound'}catch(e){btn.textContent='Add music.mp3 first'}}else{audio.pause();btn.textContent='♫ Enable sound'}});
 </script></body></html>
